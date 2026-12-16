@@ -24,14 +24,14 @@ export default function About() {
 
         <div className="trio">
           <span className="A" aria-hidden="true">About me</span>
-          <img className="lineup" src="/img/mirulsineup.png" alt="Muhammad Amirul Iqmal bin Zaini" />
+          <img className="lineup" src="img/mirulsineup.png" alt="Muhammad Amirul Iqmal bin Zaini" />
 
           <div className="rib">
             <p className="sk">Software skill</p>
             <span className="bar-line" aria-hidden="true"></span>
             <div className="icons">
               {skills.map(([file, name]) => (
-                <img key={file} src={`/img/${file}.webp`} alt={name} />
+                <img key={file} src={`img/${file}.webp`} alt={name} />
               ))}
             </div>
           </div>

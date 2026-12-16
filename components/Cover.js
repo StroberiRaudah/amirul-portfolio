@@ -13,9 +13,9 @@ export default function Cover() {
         <p className="byline">BY MUHAMMAD AMIRUL IQMAL BIN ZAINI</p>
 
         <div className="three">
-          <img className="pic" src="/img/flower.png" alt="Macro photo of a red flower" />
-          <img className="pic" src="/img/asmak.png" alt="Mountain bike rider passing a flag" />
-          <img className="pic" src="/img/ziyad.png" alt="KMDY Ziyad mountain bike challenge poster" />
+          <img className="pic" src="img/flower.png" alt="Macro photo of a red flower" />
+          <img className="pic" src="img/asmak.png" alt="Mountain bike rider passing a flag" />
+          <img className="pic" src="img/ziyad.png" alt="KMDY Ziyad mountain bike challenge poster" />
         </div>
          
       </div>

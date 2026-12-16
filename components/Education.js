@@ -39,7 +39,7 @@ export default function Education() {
             </div>
           </div>
 
-          <img className="pic group" src="/img/edu.png" alt="Amirul with his classmates" />
+          <img className="pic group" src="img/edu.png" alt="Amirul with his classmates" />
         </div>
       </div>
     </section>
