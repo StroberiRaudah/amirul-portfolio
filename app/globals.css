@@ -380,7 +380,7 @@ h2 {
 
 .ov h2 {
   text-align: center;
-  font-size: clamp(64px, 10.5vw, 152px);
+  font-size: clamp(px, 10.5vw, 152px);
   line-height: 0.88;
 }
 .cards {
