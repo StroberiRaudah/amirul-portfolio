@@ -1,8 +1,9 @@
-/** @type {import('next').NextConfig} */
+const isProd = process.env.NODE_ENV === "production";
+
 const nextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  basePath: isProd ? "/amirul-portfolio" : "",
+  images: { unoptimized: true },
 };
 
 export default nextConfig;
